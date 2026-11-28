@@ -98,7 +98,6 @@ Auto-migrates v1 flat-list format. Tests that need isolation create fresh `Agent
 
 ## Existing instruction files
 
-- `GEMINI.md` — project overview, DST data locations, known bugs/workarounds.
 - `BUGLOG.md` — resolved DST bridge bugs with root-cause analysis.
 - **`chatGPT_bridge/README.md` — ChatGPT↔WezTerm MCP 桥与三 tunnel 工具面全说明书**
   （wezterm/local-workspace/engram 架构、init/后台脚本、已知坑：connector 单 tunnel
